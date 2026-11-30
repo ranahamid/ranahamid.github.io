@@ -224,6 +224,7 @@ h2 em{font:italic 1.1em/1 var(--serif);letter-spacing:-.025em}
 .education-card>p:not(.education-footer){font-size:.88rem;color:#53654b;margin-top:15px}
 .honors{border-block:1px solid #b6c8a4;margin-top:28px;padding:19px 0;display:flex;flex-direction:column;gap:8px;font-size:.8rem;font-weight:550}
 .honors span::before{content:'✧';margin-right:10px;font-size:1rem;color:#527242}
+.honors a{display:block;width:fit-content;margin:3px 0 0 1.45rem;text-decoration:underline;text-underline-offset:.2em}
 .education-card .education-footer{margin-top:27px;font:italic 1.6rem/1.25 var(--serif);color:#4b633f}
 .credentials{padding-top:2px}
 .credentials>h3{font-size:1.25rem;letter-spacing:-.03em}
