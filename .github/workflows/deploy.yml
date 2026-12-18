@@ -32,6 +32,8 @@ jobs:
           cp -R assets _site/assets
           mkdir -p _site/calculatorx
           cp calculatorx/privacy-policy.html _site/calculatorx/
+          mkdir -p _site/noor
+          cp noor/privacy-policy.html _site/noor/
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
