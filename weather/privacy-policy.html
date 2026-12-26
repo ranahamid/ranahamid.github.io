@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the Weather mobile application.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Privacy Policy | Weather</title>
+  <style>
+    :root{color-scheme:light;--ink:#172033;--muted:#586579;--line:#e5eaf1;--surface:#f6f8fb;--accent:#1769aa;--max:860px}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--surface);color:var(--ink);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    header{background:#0f172a;color:#fff;padding:54px 22px 46px}
+    .head,main,footer{max-width:var(--max);margin:0 auto}
+    .eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#a9c9e8;font-weight:700}
+    h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:10px 0}
+    header p{margin:8px 0 0;color:#d6dfeb}
+    main{padding:28px 18px 56px}
+    .notice{background:#fff8e7;border:1px solid #f2dfae;border-radius:12px;padding:15px 18px;margin-bottom:22px;color:#624b16}
+    section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:16px 0;box-shadow:0 2px 8px rgba(15,23,42,.025)}
+    h2{font-size:1.2rem;line-height:1.35;margin:0 0 10px}
+    p{margin:8px 0}
+    ul{padding-left:1.25rem;margin:8px 0}
+    li{margin:5px 0}
+    a{color:var(--accent);text-underline-offset:3px}
+    .meta{font-size:.92rem;color:var(--muted)}
+    .placeholder{background:#fff3cd;padding:1px 5px;border-radius:4px;font-weight:600}
+    footer{padding:0 18px 36px;color:var(--muted);font-size:.9rem}
+    @media(max-width:560px){header{padding:40px 20px 34px}section{padding:19px 17px;border-radius:11px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="head">
+      <div class="eyebrow">Weather · Privacy</div>
+      <h1>Privacy Policy</h1>
+      <p>How the Weather app handles location, weather information and account data.</p>
+      <p class="meta">Effective date: <span class="placeholder">26 December 2026</span> · Last updated: <span class="placeholder">26 December 2026</span></p>
+    </div>
+  </header>
+
+  <main>
+    
+
+    <section>
+      <h2>1. About this policy</h2>
+      <p>This Privacy Policy explains how the Weather mobile application ("Weather", "the app", "we", "us") handles information when you use it. The app provides weather forecasts, saved locations, weather history, optional notifications, widgets and sharing features.</p>
+      <p>Developer / data controller: <span class="placeholder">Md Rana Hamid</span><br>
+      Contact: <span class="placeholder">ranahamid007@gmail.com</span></p>
+    </section>
+
+    <section>
+      <h2>2. Information the app handles</h2>
+      <ul>
+        <li><strong>Location:</strong> If you grant foreground location permission, the app uses your device location to request weather information for your current area. You can deny permission and use manually selected locations. The app does not require background location access.</li>
+        <li><strong>Saved locations:</strong> Locations you add, select, favorite or reorder, including the location details needed to retrieve local weather.</li>
+        <li><strong>Weather cache and history:</strong> Weather responses cached for app operation and weather snapshots recorded by the app over time. These snapshots represent information the app received or recorded; they are not necessarily measurements from a nearby physical weather station.</li>
+        <li><strong>App preferences:</strong> Settings such as language, units, display preferences and other choices needed to provide the app experience.</li>
+        <li><strong>Account information:</strong> If you choose to sign in, Firebase Authentication processes the credentials or identity-provider information required to authenticate you. Weather settings and saved-location data designated for account sync may be stored in your account's Firestore document.</li>
+        <li><strong>Notification preferences:</strong> Your notification settings and alert configuration. Notifications are scheduled locally by the app and depend on device and operating-system behavior.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. How information is stored</h2>
+      <p><strong>On your device:</strong> The app stores operational data such as saved locations, preferences, weather cache and weather history locally. Local history is device/profile-specific and is not part of the account cloud-sync data described below.</p>
+      <p><strong>In your account:</strong> When you sign in, the app may sync the supported weather settings and saved-location data to Firebase Firestore under your authenticated account. Firestore security rules are intended to restrict access to the owning account.</p>
+      <p>Signing in does not mean that every item stored on your device is uploaded. In particular, weather history remains local according to the current app implementation.</p>
+    </section>
+
+    <section>
+      <h2>4. Location and external services</h2>
+      <p>Weather uses third-party services to provide app functionality:</p>
+      <ul>
+        <li><strong>MET Norway:</strong> Weather forecast and related meteorological data. When the app requests weather data, the service receives the request information, which can include the requested geographic coordinates and technical request metadata. See <a href="https://www.met.no/en" rel="noopener noreferrer">MET Norway</a> and its <a href="https://www.met.no/en/free-meteorological-data" rel="noopener noreferrer">free meteorological data information</a>.</li>
+        <li><strong>Nominatim / OpenStreetMap:</strong> Location search and geocoding. Search terms or location information submitted for a search are sent to the service. See the <a href="https://operations.osmfoundation.org/policies/nominatim/" rel="noopener noreferrer">Nominatim Usage Policy</a> and <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer">OpenStreetMap attribution</a>.</li>
+        <li><strong>Firebase Authentication and Cloud Firestore:</strong> Optional account sign-in and supported account-data synchronization. These services are provided by Google; see <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase privacy and security information</a>.</li>
+      </ul>
+      <p>These providers process information under their own terms and privacy policies. The app does not control their independent processing. Network providers may also receive standard connection metadata such as IP address.</p>
+    </section>
+
+    <section>
+      <h2>5. Notifications</h2>
+      <p>If you enable notifications and grant permission, the app can schedule weather notifications locally on your device. You can manage notification permission through your device settings and adjust the available notification options in the app.</p>
+      <p>Notification delivery may be delayed or unavailable because of operating-system restrictions, battery settings, device state or the app's refresh limitations. Notifications should not be relied on for emergency warnings or safety-critical decisions.</p>
+    </section>
+
+    <section>
+      <h2>6. Sharing and saving images</h2>
+      <p>When you choose to share a weather summary or forecast, the app prepares the content and passes it to the sharing interface or app you select. The receiving service or person then handles that content under its own policies.</p>
+      <p>If you explicitly choose to save a generated weather image to your photo library, the app uses the relevant system permission to add that image. The app does not need general photo-library access to read your existing photos for this feature.</p>
+    </section>
+
+    <section>
+      <h2>7. Data retention and deletion</h2>
+      <p>Local weather history is retained subject to the app's configured limits (up to 400 records and 365 days per saved location). Cached weather data is retained for app operation and can be cleared using the data controls in Settings. You can also clear saved locations and local history using the available controls.</p>
+      <p>If you use an account, the app provides an account-deletion flow. The flow requires re-authentication where applicable and attempts to remove the app's designated Firestore weather-settings document, delete the Firebase Authentication account, and clear the corresponding local account data. The app reports failures rather than treating an incomplete deletion as successful. Data already shared with third parties or retained by providers under their own policies may not be deleted by this app action.</p>
+      <p>Data export is not currently provided as an in-app feature.</p>
+    </section>
+
+    <section>
+      <h2>8. Permissions and your choices</h2>
+      <ul>
+        <li><strong>Location:</strong> Optional; used while the app is in use to obtain weather for your current area. You can revoke permission in device settings.</li>
+        <li><strong>Notifications:</strong> Optional; used for locally scheduled weather notifications.</li>
+        <li><strong>Photo library:</strong> Used only when you explicitly save a generated image, subject to the platform's permission model.</li>
+      </ul>
+      <p>You can use manually selected locations if you do not grant location permission. Some features may be limited when permissions are denied.</p>
+    </section>
+
+    <section>
+      <h2>9. Children's privacy</h2>
+      <p>Weather is a general-purpose weather application and is not designed specifically to collect personal information from children. If you believe a child has provided personal information through an account, contact us using the details below so we can review the request.</p>
+    </section>
+
+    <section>
+      <h2>10. Security</h2>
+      <p>We use the security controls available in the app platform and Firebase services, including authenticated account access and owner-scoped Firestore rules for supported account data. No method of storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+    </section>
+
+    <section>
+      <h2>11. Changes to this policy</h2>
+      <p>We may update this policy when the app's features, services or data practices change. The updated version will be published at this page with a revised "Last updated" date. Please review it periodically.</p>
+    </section>
+
+    <section>
+      <h2>12. Contact</h2>
+      <p>For privacy questions or requests, contact:</p>
+      <p><strong><span class="placeholder">Rana Hamid</span></strong><br>
+      Email: <span class="placeholder">ranahamid007@gmail.com</span></p>
+    </section>
+
+    <section>
+      <h2>Service attribution</h2>
+      <p>Weather data is provided by MET Norway. Map and location-search data may use OpenStreetMap contributors through Nominatim. Weather is an independent application and is not affiliated with or endorsed by MET Norway or the OpenStreetMap Foundation.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <span id="year">2026</span> Weather. All rights reserved.</div>
+    <div>This policy describes the app's intended current behavior. Third-party services are governed by their own terms and privacy policies.</div>
+  </footer>
+</body>
+</html>
